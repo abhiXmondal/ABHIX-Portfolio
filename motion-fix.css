@@ -1,0 +1,2 @@
+/* Reveal panels sweep up as their section enters the viewport. */
+.about:before,.skills:before,.projects:before,.ambassador:before,.education:before{transform:translateY(calc(var(--entry) * -100%))}

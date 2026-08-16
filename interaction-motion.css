@@ -1,0 +1,12 @@
+/* Supplemental hover and viewport motion layer. Existing styling remains the source of truth. */
+@media (pointer:fine) and (prefers-reduced-motion:no-preference){
+  a,.button,.nav-cta,.project-card,.skill-group,.glass-card,.lab-unit,.project-spec>div,.ambassador-card,.edu-card,.photo-stage{transition:transform .34s cubic-bezier(.2,.75,.2,1),box-shadow .34s ease,border-color .34s ease,background-color .34s ease,filter .34s ease}
+  .project-card:hover,.skill-group:hover,.glass-card:hover,.lab-unit:hover,.project-spec>div:hover,.ambassador-card:hover,.edu-card:hover{transform:translate3d(0,-7px,0);box-shadow:0 19px 38px rgba(0,0,0,.22);border-color:rgba(127,230,255,.6)}
+  .photo-stage:hover{transform:scale(1.008);box-shadow:0 24px 55px rgba(0,0,0,.28)}
+  .nav a:hover,.subnav a:hover,.text-link:hover,.email-link:hover,.contact-form-link:hover,.socials a:hover,.social-matrix a:hover{letter-spacing:.13em;text-shadow:0 0 12px rgba(107,224,255,.5)}
+  h1,h2,h3,.statement,.hero-lede,.about-copy p,.mission-copy>p:last-child,.page-section p{transition:color .28s ease,text-shadow .28s ease,transform .28s ease}
+  h1:hover,h2:hover,h3:hover,.statement:hover{color:#eafaff;text-shadow:0 0 22px rgba(83,214,255,.2);transform:translate3d(4px,0,0)}
+  .hero-photo-wrap:hover .hero-photo,.portfolio-visual:hover img{transform:scale(1.08);filter:contrast(1.08) saturate(1.05)}
+}
+.scroll-enter{opacity:0;transform:translate3d(0,24px,0) scale(.985);transition:opacity .72s cubic-bezier(.2,.75,.2,1),transform .72s cubic-bezier(.2,.75,.2,1)}.scroll-enter.is-in-view{opacity:1;transform:translate3d(0,0,0) scale(1)}.scroll-enter:nth-child(2){transition-delay:.08s}.scroll-enter:nth-child(3){transition-delay:.16s}
+@media (prefers-reduced-motion:reduce){.scroll-enter{opacity:1;transform:none;transition:none!important}}
